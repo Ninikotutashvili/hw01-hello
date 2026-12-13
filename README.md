@@ -1,5 +1,5 @@
 # hw01-hello
-ჩემი დავალების განხილვა
 
-
-ეხლა რაც აქ გაქვს ხო იგივეა გითზეც>კიი წესიტ  ოკი დოკი :დ
+Hello!
+My name is Nino.
+By the end of the year I want to build a website.
