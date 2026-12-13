@@ -7,3 +7,4 @@ console.log("By the end of the year I want to build a website.");
 //მეორე ხაზი ბეჭდავს მისალმებას.
 //მესამე ხაზი ბეჭდავს სახელს.
 //მეოთხე ხაზი ბეჭდავს მიზანს.
+
